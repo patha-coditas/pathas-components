@@ -1,7 +1,10 @@
+import styles from './App.module.scss'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div className={styles.App}>
+      <div className={styles.Circle}></div>
+    </div>
   )
 }
 
